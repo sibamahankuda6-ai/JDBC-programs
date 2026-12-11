@@ -40,6 +40,7 @@ public class UserDriver {
                         System.out.println("issue in deleteing data");
                     }
                     break;
+                    
                 case 3:
                     User st = new User();
                     System.out.println("Enter the id You want to UPDATE");
